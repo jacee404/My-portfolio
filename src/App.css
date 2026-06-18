@@ -1,0 +1,260 @@
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  background-color: #f0f0f0;
+  padding: 18px 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navigation p {
+  margin: 0;
+  font-size: clamp(1.25rem, 2vw, 1.85rem);
+  color: #555;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.navigation ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  justify-content: flex-end;
+}
+
+.navigation li {
+  font-size: clamp(0.95rem, 1.2vw, 1.2rem);
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.navigation a:hover {
+  color: #007BFF;
+}
+
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 40px 28px;
+  background-color: bisque;
+}
+
+.section-text {
+  flex: 1 1 320px;
+  min-width: 260px;
+}
+
+.section-title {
+  font-size: clamp(0.9rem, 1.4vw, 1.1rem);
+  margin-bottom: 14px;
+  letter-spacing: 0.7em;
+  text-transform: uppercase;
+}
+
+.section-heading {
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  margin-bottom: 18px;
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.05;
+}
+
+.section-description {
+  font-size: clamp(1rem, 1.4vw, 1.1rem);
+  line-height: 1.8;
+  color: #555;
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.section-image-wrapper {
+  flex: 0 0 320px;
+  width: 100%;
+  max-width: 360px;
+}
+
+.section-image {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 860px) {
+  .navigation {
+    justify-content: center;
+  }
+
+  .section {
+    padding: 32px 20px;
+  }
+}
+
+@media (max-width: 680px) {
+  .navigation {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .navigation ul {
+    justify-content: center;
+  }
+
+  .section {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 28px 18px;
+  }
+
+  .section-image-wrapper {
+    max-width: 100%;
+  }
+}
+
+/* Technologies component styles */
+.technologies {
+  padding: 32px 28px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  margin: 28px;
+}
+
+.technologies__intro {
+  color: #444;
+  margin: 8px 0 18px 0;
+}
+
+.technologies__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.technologies__item {
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #fbfbfb, #ffffff);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.technologies__header {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.technologies__name {
+  font-size: 1.05rem;
+  color: #222;
+}
+
+.technologies__level {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.technologies__desc {
+  margin: 0;
+  color: #555;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 760px) {
+  .technologies__list {
+    grid-template-columns: 1fr;
+  }
+  .technologies {
+    margin: 18px;
+    padding: 24px;
+  }
+}
+
+/* Contact component styles */
+.contact {
+  padding: 32px 28px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  margin: 28px;
+}
+
+.contact h2 {
+  margin-bottom: 18px;
+  color: #222;
+}
+
+.contact__form {
+  display: grid;
+  gap: 16px;
+}
+
+.contact__label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.contact__input,
+.contact__textarea {
+  width: 100%;
+  border: 1px solid rgba(0,0,0,0.16);
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 1rem;
+  color: #222;
+  background: #fafafa;
+}
+
+.contact__input:focus,
+.contact__textarea:focus {
+  outline: none;
+  border-color: #007BFF;
+  box-shadow: 0 0 0 4px rgba(0,123,255,0.12);
+}
+
+.contact__button {
+  align-self: start;
+  width: fit-content;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  background-color: #007BFF;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.24s ease;
+}
+
+.contact__button:hover {
+  background-color: #0056d7;
+}
+
+@media (max-width: 760px) {
+  .contact {
+    margin: 18px;
+    padding: 24px;
+  }
+}
